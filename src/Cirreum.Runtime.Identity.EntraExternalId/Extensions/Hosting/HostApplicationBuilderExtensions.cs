@@ -1,9 +1,10 @@
-namespace Microsoft.Extensions.Hosting;
+namespace Cirreum.Runtime;
 
 using Cirreum.Identity;
 using Cirreum.Identity.Configuration;
 using Cirreum.Identity.Provisioning;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
 
 /// <summary>
 /// App-facing extensions for registering the Cirreum Identity EntraExternalId provider.

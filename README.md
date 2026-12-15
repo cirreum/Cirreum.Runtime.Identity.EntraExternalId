@@ -26,8 +26,7 @@ dotnet add package Cirreum.Runtime.Identity.EntraExternalId
 ## Usage
 
 ```csharp
-using Microsoft.Extensions.Hosting;
-using Microsoft.AspNetCore.Builder;
+using Cirreum.Runtime;
 
 var builder = WebApplication.CreateBuilder(args);
 
